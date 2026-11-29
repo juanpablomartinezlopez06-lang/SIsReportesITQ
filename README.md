@@ -33,8 +33,9 @@
 
 ---
 
-## 📱 3. Cuentas de Prueba (Demo Accounts)
+## 📱 3. Cuentas de Prueba "Ejemplo de como puede ser"
 
+De Administración solo existes esa `solucionesITQ@itq.edu.mx`, `0003` de lado de alumnos y maestros puedes crear siguiendo los parametros 
 Para facilitar la revisión y auditoría docente:
 
 | Rol | Usuario / Correo | NIP / Clave |
