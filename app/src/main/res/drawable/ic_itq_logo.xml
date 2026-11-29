@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="220">
+
+    <!-- Acueducto de Querétaro (Estructura Superior Transparente) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M130,5 L175,45 L170,55 L130,18 L125,5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M132,8 L168,43 L163,50 L132,18 Z" />
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M80,45 L170,45 L170,50 L80,50 Z M90,50 H95 V70 H90 Z M105,50 H110 V70 H105 Z M120,50 H125 V70 H120 Z M135,50 H140 V70 H135 Z M150,50 H155 V70 H150 Z" />
+
+    <!-- Libro Abierto con Borde Negro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:pathData="M10,65 C50,50 95,65 100,75 C105,65 150,50 190,65 L195,175 C150,160 105,175 100,185 C95,175 50,160 5,175 Z" />
+
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:pathData="M100,75 V185 M10,75 C50,60 95,75 100,85 M190,75 C150,60 105,75 100,85" />
+
+    <!-- Texto CIENCIA TECNICA -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M22,95 H32 V110 H22 Z M35,95 H45 V110 H35 Z M48,95 H58 V110 H48 Z M61,95 H71 V110 H61 Z M74,95 H84 V110 H74 Z M115,95 H125 V110 H115 Z M128,95 H138 V110 H128 Z M141,95 H151 V110 H141 Z M154,95 H164 V110 H154 Z M167,95 H177 V110 H167 Z" />
+
+    <!-- Engranaje Naranja Central -->
+    <path
+        android:fillColor="#F39C12"
+        android:pathData="M100,105 C80,105 80,145 100,145 C120,145 120,105 100,105 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,118 C93,118 93,132 100,132 C107,132 107,118 100,118 Z" />
+    <path
+        android:fillColor="#F39C12"
+        android:pathData="M96,98 H104 V107 H96 Z M96,143 H104 V152 H96 Z M78,121 V129 H87 V121 Z M113,121 V129 H122 V121 Z M83,105 L89,111 L83,117 L77,111 Z M117,105 L123,111 L117,117 L111,111 Z M83,133 L89,139 L83,145 L77,139 Z M117,133 L123,139 L117,145 L111,139 Z" />
+
+    <!-- Banner Inferior IT QUERETARO -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:pathData="M40,180 H160 V210 H40 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M44,184 H50 V206 H44 Z M52,184 H60 V190 H56 V206 H52 Z M68,188 H152 V202 H68 Z" />
+</vector>

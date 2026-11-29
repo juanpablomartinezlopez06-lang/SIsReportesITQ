@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Marca e Identidad ITQ (Modo Claro - Azul Marino Oscuro Elegante) -->
+    <color name="primary">#1B365D</color>
+    <color name="primary_variant">#0F2545</color>
+    <color name="accent">#2563EB</color>
+
+    <!-- Colores Temáticos Adaptables (Claro) -->
+    <color name="bg_app">#F8F9FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="divider_color">#E5E7EB</color>
+
+    <!-- Chips Semáforo de Admin (Modo Claro) -->
+    <color name="chip_todas_bg">#E2E8F0</color>
+    <color name="chip_todas_text">#1E293B</color>
+
+    <!-- Pendiente = ROJO SUAVE -->
+    <color name="chip_pendiente_bg">#FEE2E2</color>
+    <color name="chip_pendiente_text">#991B1B</color>
+
+    <!-- En proceso = AMARILLO/ÁMBAR SUAVE -->
+    <color name="chip_proceso_bg">#FEF3C7</color>
+    <color name="chip_proceso_text">#92400E</color>
+
+    <!-- Resueltas = VERDE SUAVE -->
+    <color name="chip_resuelto_bg">#D1FAE5</color>
+    <color name="chip_resuelto_text">#065F46</color>
+
+    <!-- Estado Badges -->
+    <color name="status_pending_bg">#FEE2E2</color>
+    <color name="status_pending_text">#991B1B</color>
+    <color name="status_process_bg">#FEF3C7</color>
+    <color name="status_process_text">#92400E</color>
+    <color name="status_resolved_bg">#D1FAE5</color>
+    <color name="status_resolved_text">#065F46</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761882846054",
+    "project_id": "sistema-de-reportes-af2e6",
+    "storage_bucket": "sistema-de-reportes-af2e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761882846054:android:fa49c19851c59f9dcf1ea7",
+        "android_client_info": {
+          "package_name": "com.example.sisreportes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVmanfVjfQRt3kj1TCLSVBzht_YYdTXN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
