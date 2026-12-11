@@ -20,10 +20,15 @@
 
 ## 📷 2. Demostración Visual (Screenshots de la Aplicación)
 
-### 🔐 Autenticación, Registro y Ajustes
-| 🔑 Inicio de Sesión (Login) | 🎓 Registro Alumno | 👨‍🏫 Registro Docente | ⚙️ Ajustes y Modo Oscuro |
-| :---: | :---: | :---: | :---: |
-| <img src="screenshots/01_login.png" width="210"/> | <img src="screenshots/02_registro_alumno.png" width="210"/> | <img src="screenshots/03_registro_docente.png" width="210"/> | <img src="screenshots/04_ajustes.png" width="210"/> |
+<img width="400" height="913" alt="Captura de pantalla 2026-12-11 092959" src="https://github.com/user-attachments/assets/0a1d5e05-8a7f-49b8-9d74-fbadd1bad48f" />
+<img width="380" height="668" alt="Captura de pantalla 2026-12-11 092950" src="https://github.com/user-attachments/assets/baf4bd52-dc37-4580-b2e0-5ab69d8280f5" />
+<img width="398" height="653" alt="Captura de pantalla 2026-12-11 092933" src="https://github.com/user-attachments/assets/20b5f67d-7d26-4257-aae8-c28fd55d4cb4" />
+<img width="391" height="885" alt="Captura de pantalla 2026-12-11 092847" src="https://github.com/user-attachments/assets/a6d55f80-9c70-437b-ae0e-00959ea34758" />
+<img width="410" height="905" alt="Captura de pantalla 2026-12-11 092833" src="https://github.com/user-attachments/assets/9a47c845-217e-4b01-9868-947beceec097" />
+<img width="402" height="761" alt="Captura de pantalla 2026-12-11 092746" src="https://github.com/user-attachments/assets/c676799b-bca5-4678-8f87-44ead091c630" />
+<img width="395" height="847" alt="Captura de pantalla 2026-12-11 092738" src="https://github.com/user-attachments/assets/429de988-fbee-4f2d-aaec-6af8d1488b5f" />
+<img width="406" height="886" alt="Captura de pantalla 2026-12-11 092724" src="https://github.com/user-attachments/assets/586842a2-04d9-4804-a79a-676836859ec3" />
+
 
 ### 🛠️ Tableros, Geolocalización y Gestión de Mantenimiento
 | 📋 Tablero Alumno (Mis Reportes) | 🛠️ Panel Mantenimiento Admin | 📍 Detalle e Integración Maps | 🛠️ Respuesta y Resolución |
