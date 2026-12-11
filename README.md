@@ -18,7 +18,21 @@
 
 ---
 
-## 🛠️ 2. Matriz de Requisitos Técnicos Implementados
+## 📷 2. Demostración Visual (Screenshots de la Aplicación)
+
+### 🔐 Autenticación, Registro y Ajustes
+| 🔑 Inicio de Sesión (Login) | 🎓 Registro Alumno | 👨‍🏫 Registro Docente | ⚙️ Ajustes y Modo Oscuro |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/01_login.png" width="210"/> | <img src="screenshots/02_registro_alumno.png" width="210"/> | <img src="screenshots/03_registro_docente.png" width="210"/> | <img src="screenshots/04_ajustes.png" width="210"/> |
+
+### 🛠️ Tableros, Geolocalización y Gestión de Mantenimiento
+| 📋 Tablero Alumno (Mis Reportes) | 🛠️ Panel Mantenimiento Admin | 📍 Detalle e Integración Maps | 🛠️ Respuesta y Resolución |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/05_tablero_alumno.png" width="210"/> | <img src="screenshots/06_tablero_admin.png" width="210"/> | <img src="screenshots/07_detalle_1.png" width="210"/> | <img src="screenshots/08_detalle_2.png" width="210"/> |
+
+---
+
+## 🛠️ 3. Matriz de Requisitos Técnicos Implementados
 
 | Módulo / Requisito | Estado | Detalles de Implementación |
 | :--- | :---: | :--- |
@@ -33,9 +47,8 @@
 
 ---
 
-## 📱 3. Cuentas de Prueba "Ejemplo de como puede ser"
+## 📱 4. Cuentas de Prueba (Demo Accounts)
 
-De Administración solo existes esa `solucionesITQ@itq.edu.mx`, `0003` de lado de alumnos y maestros puedes crear siguiendo los parametros 
 Para facilitar la revisión y auditoría docente:
 
 | Rol | Usuario / Correo | NIP / Clave |
@@ -46,7 +59,7 @@ Para facilitar la revisión y auditoría docente:
 
 ---
 
-## 🚀 4. Instrucciones de Compilación y Ejecución
+## 🚀 5. Instrucciones de Compilación y Ejecución
 
 ### Prerrequisitos:
 - Android Studio Ladybug / Jellyfish o posterior.
@@ -56,7 +69,7 @@ Para facilitar la revisión y auditoría docente:
 ### Pasos:
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/FixITQ.git
+   git clone https://github.com/juanpablomartinezlopez06-lang/SIsReportesITQ.git
    ```
 2. Abrir el proyecto en Android Studio.
 3. Sincronizar Gradle (`Sync Project with Gradle Files`).
@@ -64,7 +77,7 @@ Para facilitar la revisión y auditoría docente:
 
 ---
 
-## 🧪 5. Ejecución de Pruebas Automatizadas
+## 🧪 6. Ejecución de Pruebas Automatizadas
 
 - **Pruebas Unitarias Locales (JUnit 4):**
   ```bash
