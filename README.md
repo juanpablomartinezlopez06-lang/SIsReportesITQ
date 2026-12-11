@@ -30,12 +30,7 @@
 <img width="406" height="886" alt="Captura de pantalla 2026-12-11 092724" src="https://github.com/user-attachments/assets/586842a2-04d9-4804-a79a-676836859ec3" />
 
 
-### 🛠️ Tableros, Geolocalización y Gestión de Mantenimiento
-| 📋 Tablero Alumno (Mis Reportes) | 🛠️ Panel Mantenimiento Admin | 📍 Detalle e Integración Maps | 🛠️ Respuesta y Resolución |
-| :---: | :---: | :---: | :---: |
-| <img src="screenshots/05_tablero_alumno.png" width="210"/> | <img src="screenshots/06_tablero_admin.png" width="210"/> | <img src="screenshots/07_detalle_1.png" width="210"/> | <img src="screenshots/08_detalle_2.png" width="210"/> |
 
----
 
 ## 🛠️ 3. Matriz de Requisitos Técnicos Implementados
 
